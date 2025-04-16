@@ -39,7 +39,7 @@ Create a software that helps a user organize their hobbies based on a prioritize
    * FR2: [System sorts each activity by status](https://github.com/wpictor/CS690-FinalProject/issues/9)
    * FR3: [System saves data](https://github.com/wpictor/CS690-FinalProject/issues/5)
    * NFR1: [System should log hobby data with no user input](https://github.com/wpictor/CS690-FinalProject/issues/10)
-* UC2 - Report Hobby Information
+* UC3 - Report Hobby Information
    * FR1: [User signs in](https://github.com/wpictor/CS690-FinalProject/issues/1)
    * FR2: [User selects hobby](https://github.com/wpictor/CS690-FinalProject/issues/2)
    * FR3: [User selects reporting](https://github.com/wpictor/CS690-FinalProject/issues/11)
@@ -47,6 +47,9 @@ Create a software that helps a user organize their hobbies based on a prioritize
    * FR5: [User signs out](https://github.com/wpictor/CS690-FinalProject/issues/6)
    * NFR1: [Report should be clear and concise](https://github.com/wpictor/CS690-FinalProject/issues/13)
 
+* Constraints:
+   * Must use dotnet platform version 8
+   * Must produce a console project as the user interface
 
 
 

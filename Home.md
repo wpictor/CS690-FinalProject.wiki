@@ -1,6 +1,6 @@
 Welcome to the CS690-FinalProject wiki!
 
-## Scenario: A day in the life of Oscar
+### Scenario: A day in the life of Oscar
 Morning
 
 Oscar sits at his workbench, surrounded by paints, brushes, and unfinished miniatures from his tabletop gaming collection. “Did I finish that dragon figurine last week?” he wonders, flipping through a notebook filled with sketches and half-completed ideas.
@@ -50,6 +50,10 @@ Create a software that helps a user organize their hobbies based on a prioritize
 * Constraints:
    * Must use dotnet platform version 8
    * Must produce a console project as the user interface
+
+### Prototype:
+[Prototype UI Flow](https://excalidraw.com/#json=75Vz4yys182-3EczZ4x9s,S1enPd0MY-S8_qgE93y0xg)
+
 
 
 

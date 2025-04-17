@@ -52,5 +52,4 @@ Create a software that helps a user organize their hobbies based on a prioritize
    * Must produce a console project as the user interface
 
 ### Prototype:
-[Prototype UI Flow](https://excalidraw.com/#json=75Vz4yys182-3EczZ4x9s,S1enPd0MY-S8_qgE93y0xg)
-
+![image](https://github.com/user-attachments/assets/24a6b309-3758-4dd7-bf01-b540000acf3d)

@@ -52,4 +52,5 @@ Create a software that helps a user organize their hobbies based on a prioritize
    * Must produce a console project as the user interface
 
 ### Prototype:
-![image](https://github.com/user-attachments/assets/24a6b309-3758-4dd7-bf01-b540000acf3d)
+![image](https://github.com/user-attachments/assets/03b6e989-0ba3-449d-a9b5-f57af6733382)
+

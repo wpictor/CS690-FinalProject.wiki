@@ -1,4 +1,42 @@
 This page is to show how to run and use the application.
+# V2.0.0 User Documentation
+## Run the application
+* Follow instructions found [here](https://github.com/wpictor/CS690-FinalProject/wiki/Deployment-Documentation) to run the application
+
+## Log in
+* For V2.0.0 log in as user `Oscar` or select `Back` to end
+
+![image](https://github.com/user-attachments/assets/ed82ff04-bcea-4e8c-91f0-a83af38faa3e)
+
+## Main Menu
+
+![image](https://github.com/user-attachments/assets/c70fa96c-46ad-4454-881a-6f2e41db3dfc)
+
+### View Hobbies
+* Txt files were in the zip download and you may view current hobbies by selecting `view`
+* After selecting `view` select a hobby to continue
+
+![image](https://github.com/user-attachments/assets/4fb0da17-7762-4386-b914-808438657a44)
+
+* Select `Woodworking` or `Back` to return to the main menu
+
+![image](https://github.com/user-attachments/assets/8b8f4c4b-3f04-4a4c-a729-d8dac235f5c3)
+
+* Add new activity by selecting `Add Activity` and following the prompts for activity and priority or select `Back` to return to the previous menu
+
+![image](https://github.com/user-attachments/assets/afad06c8-1e87-4d82-869a-c1874026bbe2)
+
+### Add Hobby
+* New hobbies can be manually entered by selecting `Add New Hobby`
+* After selecting `Add New Hobby` enter name of hobby
+
+![image](https://github.com/user-attachments/assets/45838e45-80df-4f65-95c9-7b988ef536b2)
+
+### Run Hobby Report
+* You can view a current report of all hobbies and corresponding activities by selecting `Run Hobby Report`
+
+![image](https://github.com/user-attachments/assets/da8cea65-e89a-4bac-9fbd-62753f120b80)
+
 
 # V1.0.0 User Documentation
 ## Run the application

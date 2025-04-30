@@ -1,13 +1,13 @@
 This document is for a semi-technical person to run and maintain the application.
 ## V1.0.0 Release
 ### Download the executable
-* Go to the latest release [here.](https://github.com/wpictor/CS690-FinalProject/releases/tag/v1.0.0)
+* Go to V1.0.0 release [here.](https://github.com/wpictor/CS690-FinalProject/releases/tag/v1.0.0)
 * Download the executable named HobbyTracker.zip
 * Unzip on your local machine
 
 ## V2.0.1 Release
 ### Download the executable
-* Go to the latest release [here](https://github.com/wpictor/CS690-FinalProject/releases/tag/v2.0.1)
+* Go to V2.0.1 release [here](https://github.com/wpictor/CS690-FinalProject/releases/tag/v2.0.1)
 * Download the executable named HobbyTracker.zip
 * Unzip on your local machine
 

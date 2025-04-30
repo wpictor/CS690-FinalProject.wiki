@@ -1,10 +1,10 @@
 This page is to show how to run and use the application.
-# V2.0.1 User Documentation
+# V2.0.1/ V3.0.0 User Documentation
 ## Run the application
 * Follow instructions found [here](https://github.com/wpictor/CS690-FinalProject/wiki/Deployment-Documentation) to run the application
 
 ## Log in
-* For V2.0.1 log in as user `Oscar` or select `Back` to end
+* Log in as user `Oscar` or select `Back` to end
 
 ![image](https://github.com/user-attachments/assets/ed82ff04-bcea-4e8c-91f0-a83af38faa3e)
 
